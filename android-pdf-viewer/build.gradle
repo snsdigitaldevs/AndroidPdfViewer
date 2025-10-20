@@ -1,14 +1,34 @@
 apply plugin: 'com.android.library'
+apply plugin: 'maven-publish'
+
+var libraryVersion = "4.0.2"
 
 android {
-    compileSdk 34
+    compileSdk 36
 
     defaultConfig {
         namespace "com.github.barteksc.pdfviewer"
-        minSdkVersion 21
+        minSdkVersion 24
         targetSdkVersion 34
         versionCode 1
-        versionName "4.0.2"
+        versionName libraryVersion
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    publishing {
+        singleVariant('release') {
+            withSourcesJar()
+        }
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
     }
 }
 
