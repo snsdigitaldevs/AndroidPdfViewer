@@ -4,7 +4,7 @@ This fork was made in order to migrate the library to AndroidX and switch to Pdf
 
 Pull requests will be monitored for new features, but very little proactive maintenance will be done.
 
-[![Release](https://jitpack.io/v/zacharee/AndroidPdfViewer.svg)](https://jitpack.io/#zacharee/AndroidPdfViewer)
+[![Release](https://jitpack.io/v/snsdigitaldevs/AndroidPdfViewer.svg)](https://jitpack.io/#snsdigitaldevs/AndroidPdfViewer)
 
 Add to _build.gradle_:
 
@@ -20,7 +20,7 @@ allprojects {
 Add the dependency
 
 ```groovy
-implementation 'com.github.zacharee:AndroidPdfViewer:Tag'
+implementation 'com.github.snsdigitaldevs:AndroidPdfViewer:Tag'
 ```
 
 Consider also depending directly on [PdfiumAndroidKt](https://github.com/johngray1965/PdfiumAndroidKt) in order to stay

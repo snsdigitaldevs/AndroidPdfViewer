@@ -32,6 +32,22 @@ java {
     }
 }
 
+publishing {
+    publications {
+        release(MavenPublication) {
+            groupId = 'com.github.snsdigitaldevs'
+            artifactId = 'AndroidPdfViewer'
+            version = libraryVersion
+
+            println(components)
+
+            afterEvaluate {
+                from components.release
+            }
+        }
+    }
+}
+
 dependencies {
     implementation 'androidx.core:core:1.16.0'
     api 'io.legere:pdfiumandroid:1.0.33'
